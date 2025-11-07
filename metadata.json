@@ -1,0 +1,5 @@
+
+{
+  "name": "AI Thumbnail Generator",
+  "description": "An application that generates eye-catching YouTube thumbnails. Users can upload their own photo, describe the desired style, and add custom text to create a unique thumbnail using the Gemini API."
+}
